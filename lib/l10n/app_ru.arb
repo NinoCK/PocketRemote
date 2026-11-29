@@ -1,6 +1,6 @@
 {
   "@@locale": "ru",
-  "appTitle": "IR Blaster",
+  "appTitle": "PocketRemote",
   "loading": "Загрузка…",
   "unknownError": "Неизвестная ошибка",
   "failedToStart": "Не удалось запустить",
@@ -41,9 +41,9 @@
   "requestUsbPermission": "Запросить доступ USB",
   "homeHardwareTip": "Подсказка: вы уже можете создавать и упорядочивать пульты. Оборудование нужно только для передачи.",
   "homeNoIrTransmitterTitle": "Нет ИК-передатчика",
-  "homeHardwareRequiredBody": "IR Blaster может создавать и управлять пультами на любом телефоне. Но для отправки инфракрасных команд устройству нужен один из вариантов оборудования ниже.",
+  "homeHardwareRequiredBody": "PocketRemote может создавать и управлять пультами на любом телефоне. Но для отправки инфракрасных команд устройству нужен один из вариантов оборудования ниже.",
   "homeCanStillUseWithoutHardware": "Вы уже можете создавать, импортировать и упорядочивать пульты прямо сейчас.",
-  "homeWaysToUseIrBlaster": "Как использовать IR Blaster",
+  "homeWaysToUseIrBlaster": "Как использовать PocketRemote",
   "homeBuiltInIrOptionTitle": "Телефон со встроенным ИК",
   "homeBuiltInIrOptionSubtitle": "Работает на поддерживаемых телефонах со встроенным ИК-передатчиком. В этом телефоне его нет.",
   "homeBuiltInIrUnavailable": "Недоступно на этом телефоне",
@@ -136,7 +136,7 @@
   "themeHintLight": "Идеально для дневного света и хорошо освещённых мест",
   "themeHintDark": "Снижает нагрузку на глаза при слабом свете и экономит батарею на OLED",
   "supportDevelopmentTitle": "Поддержать разработку",
-  "supportDevelopmentSubtitle": "Помогите поддерживать IR Blaster и совместимость с оборудованием",
+  "supportDevelopmentSubtitle": "Помогите поддерживать PocketRemote и совместимость с оборудованием",
   "supportDevelopmentBody": "Без рекламы, без трекинга, без закрытых функций. Ваша поддержка идёт на работу с протоколами, поддержку USB-адаптеров и лучшую совместимость устройств.",
   "donate": "Поддержать",
   "starRepo": "Поставить звезду",
@@ -218,7 +218,7 @@
   "backupTip": "Подсказка: экспортируйте копию перед большими изменениями. Импорт поддерживает полные копии, старые JSON-копии только с пультами и файлы Flipper Zero .ir.",
   "aboutTitle": "О приложении",
   "aboutSubtitle": "Информация о приложении и деталях open source",
-  "aboutAppNameWithCreator": "IR Blaster - {creator}",
+  "aboutAppNameWithCreator": "PocketRemote - {creator}",
   "@aboutAppNameWithCreator": {
     "placeholders": {
       "creator": {}
@@ -309,7 +309,7 @@
   "unavailableOnThisDevice": "Недоступно на этом устройстве",
   "openOnUsbAttachTitle": "Открывать при подключении USB",
   "openOnUsbAttachSubtitle": "Android может предложить открыть приложение при подключении поддерживаемого USB ИК-адаптера.",
-  "openOnUsbAttachEnabledMessage": "При подключении поддерживаемого USB-адаптера будет предлагаться открыть IR Blaster.",
+  "openOnUsbAttachEnabledMessage": "При подключении поддерживаемого USB-адаптера будет предлагаться открыть PocketRemote.",
   "openOnUsbAttachDisabledMessage": "Предложение открыть приложение при подключении USB отключено.",
   "failedToUpdateSetting": "Не удалось обновить настройку.",
   "unnamedButton": "Безымянная кнопка",

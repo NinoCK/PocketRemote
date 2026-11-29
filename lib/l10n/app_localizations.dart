@@ -141,7 +141,7 @@ abstract class AppLocalizations {
   /// No description provided for @appTitle.
   ///
   /// In en, this message translates to:
-  /// **'IR Blaster'**
+  /// **'PocketRemote'**
   String get appTitle;
 
   /// No description provided for @loading.
@@ -387,7 +387,7 @@ abstract class AppLocalizations {
   /// No description provided for @homeHardwareRequiredBody.
   ///
   /// In en, this message translates to:
-  /// **'IR Blaster can create and manage remotes on any phone. To actually send infrared commands, your device needs one of the hardware options below.'**
+  /// **'PocketRemote can create and manage remotes on any phone. To actually send infrared commands, your device needs one of the hardware options below.'**
   String get homeHardwareRequiredBody;
 
   /// No description provided for @homeCanStillUseWithoutHardware.
@@ -399,7 +399,7 @@ abstract class AppLocalizations {
   /// No description provided for @homeWaysToUseIrBlaster.
   ///
   /// In en, this message translates to:
-  /// **'Ways to use IR Blaster'**
+  /// **'Ways to use PocketRemote'**
   String get homeWaysToUseIrBlaster;
 
   /// No description provided for @homeBuiltInIrOptionTitle.
@@ -717,7 +717,7 @@ abstract class AppLocalizations {
   /// No description provided for @supportDevelopmentSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Keep IR Blaster maintained and hardware-compatible'**
+  /// **'Keep PocketRemote maintained and hardware-compatible'**
   String get supportDevelopmentSubtitle;
 
   /// No description provided for @supportDevelopmentBody.
@@ -1713,7 +1713,7 @@ abstract class AppLocalizations {
   /// No description provided for @aboutAppNameWithCreator.
   ///
   /// In en, this message translates to:
-  /// **'IR Blaster - {creator}'**
+  /// **'PocketRemote - {creator}'**
   String aboutAppNameWithCreator(Object creator);
 
   /// No description provided for @versionLabel.
@@ -2133,7 +2133,7 @@ abstract class AppLocalizations {
   /// No description provided for @openOnUsbAttachEnabledMessage.
   ///
   /// In en, this message translates to:
-  /// **'Will suggest opening IR Blaster when a supported USB dongle is attached.'**
+  /// **'Will suggest opening PocketRemote when a supported USB dongle is attached.'**
   String get openOnUsbAttachEnabledMessage;
 
   /// No description provided for @openOnUsbAttachDisabledMessage.

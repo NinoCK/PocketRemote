@@ -9,7 +9,7 @@ class AppLocalizationsDe extends AppLocalizations {
   AppLocalizationsDe([String locale = 'de']) : super(locale);
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => 'Wird geladen…';
@@ -154,14 +154,14 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get homeHardwareRequiredBody =>
-      'IR Blaster kann Fernbedienungen auf jedem Telefon erstellen und verwalten. Um tatsächlich Infrarotbefehle zu senden, benötigt Ihr Gerät eine der unten aufgeführten Hardware-Optionen.';
+      'PocketRemote kann Fernbedienungen auf jedem Telefon erstellen und verwalten. Um tatsächlich Infrarotbefehle zu senden, benötigt Ihr Gerät eine der unten aufgeführten Hardware-Optionen.';
 
   @override
   String get homeCanStillUseWithoutHardware =>
       'Sie können Fernbedienungen jetzt schon erstellen, importieren und organisieren.';
 
   @override
-  String get homeWaysToUseIrBlaster => 'So können Sie IR Blaster nutzen';
+  String get homeWaysToUseIrBlaster => 'So können Sie PocketRemote nutzen';
 
   @override
   String get homeBuiltInIrOptionTitle => 'Telefon mit integriertem IR';
@@ -347,7 +347,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get supportDevelopmentSubtitle =>
-      'Hilf dabei, IR Blaster gepflegt und hardwarekompatibel zu halten';
+      'Hilf dabei, PocketRemote gepflegt und hardwarekompatibel zu halten';
 
   @override
   String get supportDevelopmentBody =>
@@ -920,7 +920,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String aboutAppNameWithCreator(Object creator) {
-    return 'IR Blaster - $creator';
+    return 'PocketRemote - $creator';
   }
 
   @override
@@ -1168,7 +1168,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get openOnUsbAttachEnabledMessage =>
-      'IR Blaster wird beim Anschluss eines unterstützten USB-Dongles zum Öffnen vorgeschlagen.';
+      'PocketRemote wird beim Anschluss eines unterstützten USB-Dongles zum Öffnen vorgeschlagen.';
 
   @override
   String get openOnUsbAttachDisabledMessage =>

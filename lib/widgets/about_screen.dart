@@ -113,7 +113,7 @@ class _AboutScreenState extends State<AboutScreen> {
   }
 
   String _packageName() => _info?.packageName ?? '—';
-  String _appName() => (_info?.appName.trim().isNotEmpty ?? false) ? _info!.appName : 'IR Blaster';
+  String _appName() => (_info?.appName.trim().isNotEmpty ?? false) ? _info!.appName : 'PocketRemote';
 
   List<_OtherApp> _otherApps() {
     return const <_OtherApp>[
@@ -232,7 +232,7 @@ class _AboutScreenState extends State<AboutScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'IR Blaster helps build and use custom IR remotes on Android: transmit with internal emitters, compatible USB IR dongles, or audio-to-IR LED adapters, and import signals from Flipper Zero .ir files. No accounts, no tracking, no ads.',
+                    'PocketRemote helps build and use custom IR remotes on Android: transmit with internal emitters, compatible USB IR dongles, or audio-to-IR LED adapters, and import signals from Flipper Zero .ir files. No accounts, no tracking, no ads.',
                     style: theme.textTheme.bodyMedium?.copyWith(
                       color: cs.onSurface.withOpacity(0.85),
                       height: 1.35,

@@ -9,7 +9,7 @@ class AppLocalizationsUk extends AppLocalizations {
   AppLocalizationsUk([String locale = 'uk']) : super(locale);
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => 'Завантаження…';
@@ -154,14 +154,14 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get homeHardwareRequiredBody =>
-      'IR Blaster може створювати та керувати пультами на будь-якому телефоні. Щоб фактично надсилати команди через ІЧ-порт, вашому пристрою потрібен один із наведених нижче параметрів обладнання.';
+      'PocketRemote може створювати та керувати пультами на будь-якому телефоні. Щоб фактично надсилати команди через ІЧ-порт, вашому пристрою потрібен один із наведених нижче параметрів обладнання.';
 
   @override
   String get homeCanStillUseWithoutHardware =>
       'Ви все ще можете створювати, імпортувати та впорядковувати пульти прямо зараз.';
 
   @override
-  String get homeWaysToUseIrBlaster => 'Способи використання IR Blaster';
+  String get homeWaysToUseIrBlaster => 'Способи використання PocketRemote';
 
   @override
   String get homeBuiltInIrOptionTitle => 'Телефон із вбудованим ІЧ-передавачем';
@@ -346,7 +346,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get supportDevelopmentSubtitle =>
-      'Допоможіть підтримувати IR Blaster і сумісність з обладнанням';
+      'Допоможіть підтримувати PocketRemote і сумісність з обладнанням';
 
   @override
   String get supportDevelopmentBody =>
@@ -1159,7 +1159,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get openOnUsbAttachEnabledMessage =>
-      'Буде запропоновано відкрити IR Blaster, коли під’єднано підтримуваний USB-адаптер.';
+      'Буде запропоновано відкрити PocketRemote, коли під’єднано підтримуваний USB-адаптер.';
 
   @override
   String get openOnUsbAttachDisabledMessage =>

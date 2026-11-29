@@ -9,7 +9,7 @@ class AppLocalizationsPl extends AppLocalizations {
   AppLocalizationsPl([String locale = 'pl']) : super(locale);
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => 'Wczytywanie…';
@@ -155,14 +155,14 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get homeHardwareRequiredBody =>
-      'IR Blaster może tworzyć i zarządzać pilotami na każdym telefonie. Aby jednak naprawdę wysyłać polecenia podczerwieni, urządzenie musi mieć jedną z poniższych opcji sprzętowych.';
+      'PocketRemote może tworzyć i zarządzać pilotami na każdym telefonie. Aby jednak naprawdę wysyłać polecenia podczerwieni, urządzenie musi mieć jedną z poniższych opcji sprzętowych.';
 
   @override
   String get homeCanStillUseWithoutHardware =>
       'Nadal możesz teraz tworzyć, importować i porządkować piloty.';
 
   @override
-  String get homeWaysToUseIrBlaster => 'Sposoby używania IR Blaster';
+  String get homeWaysToUseIrBlaster => 'Sposoby używania PocketRemote';
 
   @override
   String get homeBuiltInIrOptionTitle => 'Telefon z wbudowanym IR';
@@ -346,7 +346,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get supportDevelopmentSubtitle =>
-      'Pomóż utrzymać IR Blaster i zgodność ze sprzętem';
+      'Pomóż utrzymać PocketRemote i zgodność ze sprzętem';
 
   @override
   String get supportDevelopmentBody =>
@@ -910,7 +910,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String aboutAppNameWithCreator(Object creator) {
-    return 'IR Blaster - $creator';
+    return 'PocketRemote - $creator';
   }
 
   @override
@@ -1158,7 +1158,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get openOnUsbAttachEnabledMessage =>
-      'Aplikacja zasugeruje otwarcie IR Blaster po podłączeniu obsługiwanego dongla USB.';
+      'Aplikacja zasugeruje otwarcie PocketRemote po podłączeniu obsługiwanego dongla USB.';
 
   @override
   String get openOnUsbAttachDisabledMessage =>

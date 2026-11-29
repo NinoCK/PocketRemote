@@ -9,7 +9,7 @@ class AppLocalizationsMs extends AppLocalizations {
   AppLocalizationsMs([String locale = 'ms']) : super(locale);
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => 'Memuat…';
@@ -150,14 +150,14 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get homeHardwareRequiredBody =>
-      'IR Blaster boleh mencipta dan mengurus alat kawalan jauh pada mana-mana telefon. Tetapi untuk benar-benar menghantar arahan inframerah, peranti anda memerlukan salah satu pilihan perkakasan di bawah.';
+      'PocketRemote boleh mencipta dan mengurus alat kawalan jauh pada mana-mana telefon. Tetapi untuk benar-benar menghantar arahan inframerah, peranti anda memerlukan salah satu pilihan perkakasan di bawah.';
 
   @override
   String get homeCanStillUseWithoutHardware =>
       'Anda masih boleh mencipta, mengimport dan menyusun alat kawalan jauh sekarang.';
 
   @override
-  String get homeWaysToUseIrBlaster => 'Cara menggunakan IR Blaster';
+  String get homeWaysToUseIrBlaster => 'Cara menggunakan PocketRemote';
 
   @override
   String get homeBuiltInIrOptionTitle => 'Telefon dengan IR terbina dalam';
@@ -340,7 +340,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get supportDevelopmentSubtitle =>
-      'Bantu IR Blaster kekal terjaga dan serasi perkakasan';
+      'Bantu PocketRemote kekal terjaga dan serasi perkakasan';
 
   @override
   String get supportDevelopmentBody =>
@@ -900,7 +900,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String aboutAppNameWithCreator(Object creator) {
-    return 'IR Blaster - $creator';
+    return 'PocketRemote - $creator';
   }
 
   @override
@@ -1146,7 +1146,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get openOnUsbAttachEnabledMessage =>
-      'Akan mencadangkan membuka IR Blaster apabila dongel USB yang disokong dipasang.';
+      'Akan mencadangkan membuka PocketRemote apabila dongel USB yang disokong dipasang.';
 
   @override
   String get openOnUsbAttachDisabledMessage =>

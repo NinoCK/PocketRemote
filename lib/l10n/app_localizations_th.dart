@@ -9,7 +9,7 @@ class AppLocalizationsTh extends AppLocalizations {
   AppLocalizationsTh([String locale = 'th']) : super(locale);
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => 'กำลังโหลด…';
@@ -149,14 +149,14 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get homeHardwareRequiredBody =>
-      'IR Blaster สามารถสร้างและจัดการรีโมตได้บนโทรศัพท์ทุกรุ่น แต่หากต้องการส่งคำสั่งอินฟราเรดจริง อุปกรณ์ของคุณต้องมีฮาร์ดแวร์อย่างใดอย่างหนึ่งด้านล่างนี้';
+      'PocketRemote สามารถสร้างและจัดการรีโมตได้บนโทรศัพท์ทุกรุ่น แต่หากต้องการส่งคำสั่งอินฟราเรดจริง อุปกรณ์ของคุณต้องมีฮาร์ดแวร์อย่างใดอย่างหนึ่งด้านล่างนี้';
 
   @override
   String get homeCanStillUseWithoutHardware =>
       'ตอนนี้คุณยังสร้าง นำเข้า และจัดระเบียบรีโมตได้อยู่';
 
   @override
-  String get homeWaysToUseIrBlaster => 'วิธีใช้งาน IR Blaster';
+  String get homeWaysToUseIrBlaster => 'วิธีใช้งาน PocketRemote';
 
   @override
   String get homeBuiltInIrOptionTitle => 'โทรศัพท์ที่มี IR ในตัว';
@@ -339,7 +339,7 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get supportDevelopmentSubtitle =>
-      'ช่วยให้ IR Blaster ได้รับการดูแลและรองรับฮาร์ดแวร์ต่อไป';
+      'ช่วยให้ PocketRemote ได้รับการดูแลและรองรับฮาร์ดแวร์ต่อไป';
 
   @override
   String get supportDevelopmentBody =>

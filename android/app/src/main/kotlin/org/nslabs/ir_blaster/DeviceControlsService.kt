@@ -92,7 +92,7 @@ class DeviceControlsService : ControlsProviderService() {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
         return Control.StatelessBuilder(CONTROL_APP_ID, pendingIntent)
-            .setTitle("IR Blaster")
+            .setTitle("PocketRemote")
             .setSubtitle("Open app to add favorites")
             .setDeviceType(0)
             .setCustomIcon(Icon.createWithResource(this, R.drawable.ic_dc_generic))

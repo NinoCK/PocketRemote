@@ -9,7 +9,7 @@ class AppLocalizationsPt extends AppLocalizations {
   AppLocalizationsPt([String locale = 'pt']) : super(locale);
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => 'A carregar…';
@@ -154,14 +154,14 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get homeHardwareRequiredBody =>
-      'O IR Blaster pode criar e gerir comandos em qualquer telemóvel. Para enviar efetivamente comandos por infravermelhos, o seu dispositivo precisa de uma das opções de hardware abaixo.';
+      'O PocketRemote pode criar e gerir comandos em qualquer telemóvel. Para enviar efetivamente comandos por infravermelhos, o seu dispositivo precisa de uma das opções de hardware abaixo.';
 
   @override
   String get homeCanStillUseWithoutHardware =>
       'Ainda pode criar, importar e organizar comandos neste momento.';
 
   @override
-  String get homeWaysToUseIrBlaster => 'Formas de usar o IR Blaster';
+  String get homeWaysToUseIrBlaster => 'Formas de usar o PocketRemote';
 
   @override
   String get homeBuiltInIrOptionTitle => 'Telemóvel com IV integrado';
@@ -347,7 +347,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get supportDevelopmentSubtitle =>
-      'Ajuda a manter o IR Blaster e a sua compatibilidade de hardware';
+      'Ajuda a manter o PocketRemote e a sua compatibilidade de hardware';
 
   @override
   String get supportDevelopmentBody =>
@@ -914,7 +914,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String aboutAppNameWithCreator(Object creator) {
-    return 'IR Blaster - $creator';
+    return 'PocketRemote - $creator';
   }
 
   @override
@@ -1163,7 +1163,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get openOnUsbAttachEnabledMessage =>
-      'Vai sugerir abrir o IR Blaster quando um dongle USB compatível for ligado.';
+      'Vai sugerir abrir o PocketRemote quando um dongle USB compatível for ligado.';
 
   @override
   String get openOnUsbAttachDisabledMessage =>
@@ -4879,7 +4879,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   AppLocalizationsPtBr() : super('pt_BR');
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => 'Carregando…';
@@ -5025,14 +5025,14 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get homeHardwareRequiredBody =>
-      'O IR Blaster pode criar e gerenciar controles remotos em qualquer telefone. Para realmente enviar comandos por infravermelho, seu dispositivo precisa de uma das opções de hardware abaixo.';
+      'O PocketRemote pode criar e gerenciar controles remotos em qualquer telefone. Para realmente enviar comandos por infravermelho, seu dispositivo precisa de uma das opções de hardware abaixo.';
 
   @override
   String get homeCanStillUseWithoutHardware =>
       'Você ainda pode criar, importar e organizar controles remotos agora mesmo.';
 
   @override
-  String get homeWaysToUseIrBlaster => 'Formas de usar o IR Blaster';
+  String get homeWaysToUseIrBlaster => 'Formas de usar o PocketRemote';
 
   @override
   String get homeBuiltInIrOptionTitle => 'Telefone com IR embutido';
@@ -5218,7 +5218,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get supportDevelopmentSubtitle =>
-      'Ajuda a manter o IR Blaster e a compatibilidade de hardware';
+      'Ajuda a manter o PocketRemote e a compatibilidade de hardware';
 
   @override
   String get supportDevelopmentBody =>
@@ -5786,7 +5786,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String aboutAppNameWithCreator(Object creator) {
-    return 'IR Blaster - $creator';
+    return 'PocketRemote - $creator';
   }
 
   @override
@@ -6035,7 +6035,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get openOnUsbAttachEnabledMessage =>
-      'Vai sugerir abrir o IR Blaster quando um dongle USB compatível for conectado.';
+      'Vai sugerir abrir o PocketRemote quando um dongle USB compatível for conectado.';
 
   @override
   String get openOnUsbAttachDisabledMessage =>

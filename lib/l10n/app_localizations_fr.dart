@@ -9,7 +9,7 @@ class AppLocalizationsFr extends AppLocalizations {
   AppLocalizationsFr([String locale = 'fr']) : super(locale);
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => 'Chargement…';
@@ -153,14 +153,14 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get homeHardwareRequiredBody =>
-      'IR Blaster permet de créer et de gérer des télécommandes sur n\'importe quel téléphone. Pour envoyer réellement des commandes infrarouges, votre appareil a besoin de l\'une des options matérielles ci-dessous.';
+      'PocketRemote permet de créer et de gérer des télécommandes sur n\'importe quel téléphone. Pour envoyer réellement des commandes infrarouges, votre appareil a besoin de l\'une des options matérielles ci-dessous.';
 
   @override
   String get homeCanStillUseWithoutHardware =>
       'Vous pouvez déjà créer, importer et organiser des télécommandes dès maintenant.';
 
   @override
-  String get homeWaysToUseIrBlaster => 'Façons d\'utiliser IR Blaster';
+  String get homeWaysToUseIrBlaster => 'Façons d\'utiliser PocketRemote';
 
   @override
   String get homeBuiltInIrOptionTitle => 'Téléphone avec IR intégré';
@@ -346,7 +346,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get supportDevelopmentSubtitle =>
-      'Aidez IR Blaster à rester maintenu et compatible';
+      'Aidez PocketRemote à rester maintenu et compatible';
 
   @override
   String get supportDevelopmentBody =>
@@ -914,7 +914,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String aboutAppNameWithCreator(Object creator) {
-    return 'IR Blaster - $creator';
+    return 'PocketRemote - $creator';
   }
 
   @override
@@ -1162,7 +1162,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get openOnUsbAttachEnabledMessage =>
-      'Proposera d\'ouvrir IR Blaster quand un dongle USB compatible est branché.';
+      'Proposera d\'ouvrir PocketRemote quand un dongle USB compatible est branché.';
 
   @override
   String get openOnUsbAttachDisabledMessage =>

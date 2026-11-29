@@ -9,7 +9,7 @@ class AppLocalizationsJa extends AppLocalizations {
   AppLocalizationsJa([String locale = 'ja']) : super(locale);
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => '読み込み中…';
@@ -144,13 +144,13 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get homeHardwareRequiredBody =>
-      'IR Blaster はどのスマートフォンでもリモコンの作成と管理ができます。実際に赤外線コマンドを送信するには、下記のいずれかのハードウェアが必要です。';
+      'PocketRemote はどのスマートフォンでもリモコンの作成と管理ができます。実際に赤外線コマンドを送信するには、下記のいずれかのハードウェアが必要です。';
 
   @override
   String get homeCanStillUseWithoutHardware => '今すぐリモコンの作成、インポート、整理は行えます。';
 
   @override
-  String get homeWaysToUseIrBlaster => 'IR Blaster の使い方';
+  String get homeWaysToUseIrBlaster => 'PocketRemote の使い方';
 
   @override
   String get homeBuiltInIrOptionTitle => 'IR 内蔵スマートフォン';
@@ -327,7 +327,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get supportDevelopmentTitle => '開発を支援';
 
   @override
-  String get supportDevelopmentSubtitle => 'IR Blasterの保守とハード互換性を支援';
+  String get supportDevelopmentSubtitle => 'PocketRemoteの保守とハード互換性を支援';
 
   @override
   String get supportDevelopmentBody =>
@@ -869,7 +869,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String aboutAppNameWithCreator(Object creator) {
-    return 'IR Blaster - $creator';
+    return 'PocketRemote - $creator';
   }
 
   @override
@@ -1101,7 +1101,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get openOnUsbAttachEnabledMessage =>
-      '対応USBドングル接続時にIR Blasterを開く提案を表示します。';
+      '対応USBドングル接続時にPocketRemoteを開く提案を表示します。';
 
   @override
   String get openOnUsbAttachDisabledMessage => 'USB接続時に開く提案はしません。';

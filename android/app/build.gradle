@@ -44,7 +44,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "org.nslabs.ir_blaster"
+        applicationId "io.github.ninock.pocketremote"
         minSdkVersion flutter.minSdkVersion
         targetSdkVersion 36
         versionCode flutterVersionCode.toInteger()

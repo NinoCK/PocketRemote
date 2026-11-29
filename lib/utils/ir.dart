@@ -162,7 +162,7 @@ void _reportFlutterError(String where, Object error, StackTrace stack) {
     FlutterErrorDetails(
       exception: error,
       stack: stack,
-      library: 'IR Blaster',
+      library: 'PocketRemote',
       context: ErrorDescription(where),
       informationCollector: () sync* {
         yield DiagnosticsProperty<String>('channel', platform.name);

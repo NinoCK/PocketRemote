@@ -9,7 +9,7 @@ class AppLocalizationsFil extends AppLocalizations {
   AppLocalizationsFil([String locale = 'fil']) : super(locale);
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => 'Naglo-load…';
@@ -155,14 +155,15 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get homeHardwareRequiredBody =>
-      'Kayang gumawa at mamahala ng IR Blaster ng mga remote sa anumang telepono. Pero para aktuwal na makapagpadala ng infrared command, kailangan ng iyong device ang isa sa mga hardware option sa ibaba.';
+      'Kayang gumawa at mamahala ng PocketRemote ng mga remote sa anumang telepono. Pero para aktuwal na makapagpadala ng infrared command, kailangan ng iyong device ang isa sa mga hardware option sa ibaba.';
 
   @override
   String get homeCanStillUseWithoutHardware =>
       'Maaari ka pa ring gumawa, mag-import, at mag-ayos ng mga remote ngayon din.';
 
   @override
-  String get homeWaysToUseIrBlaster => 'Mga paraan para gamitin ang IR Blaster';
+  String get homeWaysToUseIrBlaster =>
+      'Mga paraan para gamitin ang PocketRemote';
 
   @override
   String get homeBuiltInIrOptionTitle => 'Teleponong may built-in IR';
@@ -346,7 +347,7 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get supportDevelopmentSubtitle =>
-      'Keep IR Blaster maintained at hardware-compatible';
+      'Keep PocketRemote maintained at hardware-compatible';
 
   @override
   String get supportDevelopmentBody =>
@@ -912,7 +913,7 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String aboutAppNameWithCreator(Object creator) {
-    return 'IR Blaster - $creator';
+    return 'PocketRemote - $creator';
   }
 
   @override
@@ -1162,7 +1163,7 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get openOnUsbAttachEnabledMessage =>
-      'Will suggest opening IR Blaster when a supported USB dongle is attached.';
+      'Will suggest opening PocketRemote when a supported USB dongle is attached.';
 
   @override
   String get openOnUsbAttachDisabledMessage =>

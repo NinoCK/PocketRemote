@@ -1,46 +1,34 @@
-
-# Android IR Blaster
-
-<a href="https://play.google.com/store/apps/details?id=org.nslabs.ir_blaster">
-<img src="fastlane/metadata/android/en-US/images/icon.png" width="160" alt="Android Infrared Blaster icon" align="left" style="border: solid 1px #ddd;"/>
-</a>
-<div>
-<h3 style="font-size: 2.2rem; letter-spacing: 1px;">IR Blaster Remote</h3>
-<p style="font-size: 1.15rem; font-weight: 500;">
-    <strong>Universal IR Remote for Android</strong><br>
-    <strong>IR Blaster</strong> is an Android application for creating, managing, and transmitting infrared (IR) signals through multiple output methods, including a device’s built-in IR emitter, supported USB IR dongles, and audio-to-IR LED adapters.
-
-The app enables users to build fully custom remotes, discover unknown IR codes through guided brute-force tools, and seamlessly manage IR configurations. It also supports importing IR signals from Flipper Zero `.ir` files, **IRPLUS `.irplus` / XML files**, and **LIRC `.conf` / `.cfg` / `.lirc` files**, making it easy to reuse and adapt existing IR libraries across devices.
-
-It also includes a GitHub Store for browsing compatible IR files directly from GitHub repositories and importing them into the app without manually downloading and moving files first. For supported USB learning dongles, Learning Mode can capture a signal from a physical remote, preview it, and save it into a new or existing remote.
-
-IR Blaster is designed to be flexible, hardware-agnostic, and user-friendly, while remaining powerful enough for advanced users who need precise control over IR protocols and signal timing.
-
-  </p>
-
 <div align="center">
 
-  [![GitHub License](https://img.shields.io/github/license/iodn/android-ir-blaster)](LICENSE)
-  [![Issues](https://img.shields.io/github/issues/iodn/android-ir-blaster.svg)](https://github.com/iodn/android-ir-blaster/issues)
-  [![Pull Requests](https://img.shields.io/github/issues-pr/iodn/android-ir-blaster.svg)](https://github.com/iodn/android-ir-blaster/pulls)
-  [![Android Version](https://img.shields.io/badge/Android-11.0%2B-green.svg)](https://www.android.com)
-  
-<div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
-  <a href="https://f-droid.org/en/packages/org.nslabs.ir_blaster/" style="display:inline-flex; align-items:center;">
-    <img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-         alt="Get it on F-Droid"
-         style="display:block; height:90px; width:auto;">
-  </a>
+  <img src="fastlane/metadata/android/en-US/images/icon.png" alt="PocketRemote logo" width="112" height="112" />
 
-  <a href="https://play.google.com/store/apps/details?id=org.nslabs.ir_blaster" style="display:inline-flex; align-items:center;">
-    <img src="https://raw.githubusercontent.com/pioug/google-play-badges/06ccd9252af1501613da2ca28eaffe31307a4e6d/svg/English.svg"
-         alt="Get it on Google Play"
-         style="display:block; height:70px; width:auto;">
-  </a>
-</div>
+  # PocketRemote
+
+  ### *A universal IR remote in your pocket.*
 
 </div>
 
+PocketRemote is one of the Pocket apps (PocketLauncher, PocketSearch, PocketNews, PocketCode,
+PocketConnect). It is a fork of [IR Blaster](https://github.com/iodn/android-ir-blaster) by KaijinLab:
+build custom remotes, transmit through the phone's IR emitter, a USB IR dongle or an audio-to-IR LED
+adapter, find unknown codes with the signal tester, learn codes from a physical remote, and import
+Flipper Zero `.ir`, IRPLUS and LIRC files or browse them from GitHub.
+
+App ID: `io.github.ninock.pocketremote`. Its JSON backups stay compatible with IR Blaster's.
+
+Release builds are signed with `android/key.properties` (`storeFile`, `storePassword`, `keyAlias`,
+`keyPassword`), which is git-ignored with the keystore; never commit them. Build with the pinned
+Flutter SDK in `.flutter` (`git submodule update --init`; a shallow clone also needs its version tag,
+`git -C .flutter fetch --depth 1 origin tag 3.38.6`, or Flutter reports version 0.0.0):
+
+```sh
+python tools/build_ir_db.py   # generates assets/db/irblaster.sqlite (git-ignored)
+.flutter/bin/flutter build apk --release --no-tree-shake-icons
+```
+
+`--no-tree-shake-icons` is required: button icons are stored as code points and built at runtime.
+
+The rest of this README is IR Blaster's documentation and applies to PocketRemote unchanged.
 
 ## Overview
 
@@ -237,26 +225,9 @@ Notes:
 
 ## Installation
 
-1. Download the APK:
-
-[<img src="https://raw.githubusercontent.com/pioug/google-play-badges/06ccd9252af1501613da2ca28eaffe31307a4e6d/svg/English.svg"
-     alt="Get it on Google Play"
-     height="80">](https://play.google.com/store/apps/details?id=org.nslabs.ir_blaster)
-
-[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-     alt="Get it on F-Droid"
-     height="113">](https://f-droid.org/en/packages/org.nslabs.ir_blaster/)
-     
-Or download the latest APK from the Releases Section.
-
-2. Install the Application:
-   - Enable installation from unknown sources if needed.
-   - Follow the on‑screen instructions.
-
-3. Launch and Configure:
-   - Open IR Blaster.
-   - Choose your transmitter (Settings > IR Transmitter).
-   - Create remotes or import a Flipper Zero `.ir` file.
+Build the APK as above, or download it from this repository's Releases, then install it
+(allow installs from unknown sources if asked). Open PocketRemote, choose your transmitter
+(Settings > IR Transmitter), then create remotes or import a Flipper Zero `.ir` file.
 
 ## Usage
 
@@ -301,7 +272,7 @@ Or download the latest APK from the Releases Section.
 
 ## Contributing
 
-Contributions are welcome! If you'd like to help improve IR Blaster:
+Contributions are welcome! If you'd like to help improve PocketRemote:
 Please do not submit pull requests that only modify translation or localization files in `lib/l10n/*.arb`. Translation contributions are not being accepted through PRs.
 1. Fork the repository.
 2. Create a new branch for your feature or bug fix.
@@ -317,9 +288,9 @@ If you encounter any issues or have questions, please open an issue on the GitHu
 
 ## Acknowledgments
 
-IR Blaster is originally a fork of [osram-remote](https://github.com/TalkingPanda0/osram-remote). Special thanks to [TalkingPanda0](https://github.com/TalkingPanda0) for his foundational work.
+PocketRemote is a fork of [IR Blaster](https://github.com/iodn/android-ir-blaster) by KaijinLab, which is itself originally a fork of [osram-remote](https://github.com/TalkingPanda0/osram-remote). Special thanks to [TalkingPanda0](https://github.com/TalkingPanda0) for his foundational work.
 
-## More Apps by KaijinLab!
+## More apps by KaijinLab (IR Blaster's author)
 
 | App                                                               | What it does                                                                   |
 | ----------------------------------------------------------------- | ------------------------------------------------------------------------------ |

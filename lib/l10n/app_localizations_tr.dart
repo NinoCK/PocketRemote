@@ -9,7 +9,7 @@ class AppLocalizationsTr extends AppLocalizations {
   AppLocalizationsTr([String locale = 'tr']) : super(locale);
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => 'Yükleniyor…';
@@ -151,14 +151,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get homeHardwareRequiredBody =>
-      'IR Blaster herhangi bir telefonda kumandalar oluşturup yönetebilir. Ancak gerçekten kızılötesi komut göndermek için cihazınızın aşağıdaki donanım seçeneklerinden birine sahip olması gerekir.';
+      'PocketRemote herhangi bir telefonda kumandalar oluşturup yönetebilir. Ancak gerçekten kızılötesi komut göndermek için cihazınızın aşağıdaki donanım seçeneklerinden birine sahip olması gerekir.';
 
   @override
   String get homeCanStillUseWithoutHardware =>
       'Şu anda yine de kumandalar oluşturabilir, içe aktarabilir ve düzenleyebilirsiniz.';
 
   @override
-  String get homeWaysToUseIrBlaster => 'IR Blaster kullanma yolları';
+  String get homeWaysToUseIrBlaster => 'PocketRemote kullanma yolları';
 
   @override
   String get homeBuiltInIrOptionTitle => 'Dahili IR bulunan telefon';
@@ -342,7 +342,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get supportDevelopmentSubtitle =>
-      'IR Blaster\'ın bakımını ve donanım uyumluluğunu destekleyin';
+      'PocketRemote\'ın bakımını ve donanım uyumluluğunu destekleyin';
 
   @override
   String get supportDevelopmentBody =>
@@ -904,7 +904,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String aboutAppNameWithCreator(Object creator) {
-    return 'IR Blaster - $creator';
+    return 'PocketRemote - $creator';
   }
 
   @override
@@ -1149,7 +1149,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get openOnUsbAttachEnabledMessage =>
-      'Desteklenen bir USB dongle takıldığında IR Blaster\'ı açmayı önerecek.';
+      'Desteklenen bir USB dongle takıldığında PocketRemote\'ı açmayı önerecek.';
 
   @override
   String get openOnUsbAttachDisabledMessage =>

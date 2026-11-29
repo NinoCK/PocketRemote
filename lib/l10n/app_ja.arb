@@ -1,6 +1,6 @@
 {
   "@@locale": "ja",
-  "appTitle": "IR Blaster",
+  "appTitle": "PocketRemote",
   "loading": "読み込み中…",
   "unknownError": "不明なエラー",
   "failedToStart": "開始に失敗しました",
@@ -41,9 +41,9 @@
   "requestUsbPermission": "USB権限を要求",
   "homeHardwareTip": "ヒント リモコンの作成や整理は今でも可能です。ハードが必要なのは送信時だけです。",
   "homeNoIrTransmitterTitle": "IR送信機がありません",
-  "homeHardwareRequiredBody": "IR Blaster はどのスマートフォンでもリモコンの作成と管理ができます。実際に赤外線コマンドを送信するには、下記のいずれかのハードウェアが必要です。",
+  "homeHardwareRequiredBody": "PocketRemote はどのスマートフォンでもリモコンの作成と管理ができます。実際に赤外線コマンドを送信するには、下記のいずれかのハードウェアが必要です。",
   "homeCanStillUseWithoutHardware": "今すぐリモコンの作成、インポート、整理は行えます。",
-  "homeWaysToUseIrBlaster": "IR Blaster の使い方",
+  "homeWaysToUseIrBlaster": "PocketRemote の使い方",
   "homeBuiltInIrOptionTitle": "IR 内蔵スマートフォン",
   "homeBuiltInIrOptionSubtitle": "内蔵 IR ブラスターを備えた対応スマートフォンで動作します。このスマートフォンには搭載されていません。",
   "homeBuiltInIrUnavailable": "このスマートフォンでは利用できません",
@@ -136,7 +136,7 @@
   "themeHintLight": "日中や明るい場所に最適です",
   "themeHintDark": "暗い場所で目の負担を減らし OLED画面では電池も節約します。",
   "supportDevelopmentTitle": "開発を支援",
-  "supportDevelopmentSubtitle": "IR Blasterの保守とハード互換性を支援",
+  "supportDevelopmentSubtitle": "PocketRemoteの保守とハード互換性を支援",
   "supportDevelopmentBody": "広告なし 追跡なし 機能制限なし。ご支援はプロトコル対応 USBドングル対応 端末互換性向上に使われます。",
   "donate": "寄付",
   "starRepo": "リポジトリにスター",
@@ -218,7 +218,7 @@
   "backupTip": "ヒント 大きな編集の前にバックアップをエクスポートしてください。取り込みでは完全バックアップ 旧形式のリモコンのみJSONバックアップ Flipper Zeroの.irファイルに対応します。",
   "aboutTitle": "情報",
   "aboutSubtitle": "アプリ情報とオープンソース情報",
-  "aboutAppNameWithCreator": "IR Blaster - {creator}",
+  "aboutAppNameWithCreator": "PocketRemote - {creator}",
   "@aboutAppNameWithCreator": {
     "placeholders": {
       "creator": {}
@@ -309,7 +309,7 @@
   "unavailableOnThisDevice": "この端末では利用不可",
   "openOnUsbAttachTitle": "USB接続時に開く",
   "openOnUsbAttachSubtitle": "対応するUSB IRドングル接続時に Androidがアプリを開くよう提案することがあります。",
-  "openOnUsbAttachEnabledMessage": "対応USBドングル接続時にIR Blasterを開く提案を表示します。",
+  "openOnUsbAttachEnabledMessage": "対応USBドングル接続時にPocketRemoteを開く提案を表示します。",
   "openOnUsbAttachDisabledMessage": "USB接続時に開く提案はしません。",
   "failedToUpdateSetting": "設定の更新に失敗しました。",
   "unnamedButton": "無名のボタン",

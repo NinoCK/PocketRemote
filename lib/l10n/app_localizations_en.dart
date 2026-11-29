@@ -9,7 +9,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'IR Blaster';
+  String get appTitle => 'PocketRemote';
 
   @override
   String get loading => 'Loading…';
@@ -155,14 +155,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeHardwareRequiredBody =>
-      'IR Blaster can create and manage remotes on any phone. To actually send infrared commands, your device needs one of the hardware options below.';
+      'PocketRemote can create and manage remotes on any phone. To actually send infrared commands, your device needs one of the hardware options below.';
 
   @override
   String get homeCanStillUseWithoutHardware =>
       'You can still create, import, and organize remotes right now.';
 
   @override
-  String get homeWaysToUseIrBlaster => 'Ways to use IR Blaster';
+  String get homeWaysToUseIrBlaster => 'Ways to use PocketRemote';
 
   @override
   String get homeBuiltInIrOptionTitle => 'Phone with built-in IR';
@@ -347,7 +347,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get supportDevelopmentSubtitle =>
-      'Keep IR Blaster maintained and hardware-compatible';
+      'Keep PocketRemote maintained and hardware-compatible';
 
   @override
   String get supportDevelopmentBody =>
@@ -904,7 +904,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String aboutAppNameWithCreator(Object creator) {
-    return 'IR Blaster - $creator';
+    return 'PocketRemote - $creator';
   }
 
   @override
@@ -1149,7 +1149,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get openOnUsbAttachEnabledMessage =>
-      'Will suggest opening IR Blaster when a supported USB dongle is attached.';
+      'Will suggest opening PocketRemote when a supported USB dongle is attached.';
 
   @override
   String get openOnUsbAttachDisabledMessage =>
