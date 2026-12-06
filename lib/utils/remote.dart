@@ -1,7 +1,9 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
 import 'package:image_picker/image_picker.dart';
+import 'package:irblaster_controller/state/pocket_cards.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:uuid/uuid.dart';
 
@@ -132,6 +134,14 @@ class Remote {
   String name;
   bool useNewStyle;
 
+  /// Whether PocketLauncher's panel shows a Pocket card for this remote
+  /// (docs/contracts/pocket-cards.md). Off unless the user marks the remote.
+  bool showInPocketLauncher;
+
+  /// Ids of the buttons the user chose for that card, in order (at most 4).
+  /// Empty means "pick sensible defaults", see `pocket_cards.dart`.
+  List<String> pocketCardButtonIds;
+
   static int _nextId = 1;
 
   Remote({
@@ -139,16 +149,26 @@ class Remote {
     required this.buttons,
     required this.name,
     this.useNewStyle = false,
-  }) : id = id ?? _nextId++;
+    this.showInPocketLauncher = false,
+    List<String> pocketCardButtonIds = const <String>[],
+  })  : id = id ?? _nextId++,
+        pocketCardButtonIds = List<String>.of(pocketCardButtonIds);
 
+  /// The `pocketCard` key is only written for a marked remote, so unmarked
+  /// remotes (and every backup made before this feature) look exactly like
+  /// IR Blaster's; IR Blaster ignores the key when it reads a backup.
   Map<String, dynamic> toJson() => {
         'id': id,
         'buttons': buttons.map((b) => b.toJson()).toList(),
         'name': name,
         'useNewStyle': useNewStyle,
+        if (showInPocketLauncher)
+          'pocketCard': <String, dynamic>{'buttons': pocketCardButtonIds},
       };
 
   factory Remote.fromJson(Map<String, dynamic> json) {
+    final pocketCard = json['pocketCard'];
+    final pocketButtons = pocketCard is Map ? pocketCard['buttons'] : null;
     return Remote(
       id: json['id'] is int ? json['id'] as int : int.tryParse('${json['id']}'),
       buttons: (json['buttons'] as List<dynamic>? ?? const [])
@@ -157,6 +177,10 @@ class Remote {
           .toList(),
       name: (json['name'] as String?) ?? '',
       useNewStyle: (json['useNewStyle'] as bool?) ?? false,
+      showInPocketLauncher: pocketCard is Map,
+      pocketCardButtonIds: pocketButtons is List
+          ? pocketButtons.whereType<String>().toList()
+          : const <String>[],
     );
   }
 }
@@ -173,10 +197,12 @@ Future<File> get _remotesFile async {
 
 Future<File> writeRemotelist(List<Remote> remotes) async {
   final file = await _remotesFile;
-  return file.writeAsString(
+  final written = await file.writeAsString(
     jsonEncode(remotes.map((remote) => remote.toJson()).toList()),
     flush: true,
   );
+  unawaited(PocketCards.instance.sync(list: remotes));
+  return written;
 }
 
 Future<List<Remote>> readRemotes() async {

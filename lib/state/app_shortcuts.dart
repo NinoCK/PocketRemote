@@ -15,6 +15,9 @@ import 'package:irblaster_controller/widgets/macro_run_screen.dart';
 import 'package:irblaster_controller/widgets/remote_view.dart';
 import 'package:irblaster_controller/widgets/universal_power_screen.dart';
 
+/// Prefix of the shortcut action that opens one remote; the rest is its id.
+const String kOpenRemoteActionPrefix = 'open_remote:';
+
 class AppShortcutController {
   AppShortcutController._();
 
@@ -171,6 +174,19 @@ class AppShortcutController {
     String action,
   ) async {
     await _ensureDataLoaded();
+
+    // A header tap on a Pocket card in PocketLauncher (docs/contracts/pocket-cards.md),
+    // or a card button the phone's IR emitter cannot send: `open_remote:<remote id>`.
+    if (action.startsWith(kOpenRemoteActionPrefix)) {
+      final id = int.tryParse(action.substring(kOpenRemoteActionPrefix.length));
+      final remote = remotes.where((r) => r.id == id).firstOrNull;
+      if (remote == null) return;
+      await navigator.push(
+        MaterialPageRoute(builder: (_) => RemoteView(remote: remote)),
+      );
+      return;
+    }
+
     final snapshot = await ContinueContextsPrefs.load();
 
     switch (_ShortcutAction.fromWire(action)) {

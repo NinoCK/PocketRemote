@@ -4883,4 +4883,26 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get clearTooltip => 'Löschen';
+
+  @override
+  String get pocketCardsSettingTitle => 'Show cards in PocketLauncher';
+
+  @override
+  String get pocketCardsSettingSubtitle =>
+      'Remotes you mark appear as cards in PocketLauncher’s panel, with a few of their buttons.';
+
+  @override
+  String get pocketCardRemoteTitle => 'Show in PocketLauncher';
+
+  @override
+  String get pocketCardRemoteSubtitle =>
+      'A card in PocketLauncher’s panel with a few of this remote’s buttons';
+
+  @override
+  String get pocketCardButtonsTitle => 'Buttons on the card';
+
+  @override
+  String pocketCardButtonsHint(int count) {
+    return 'Choose up to $count buttons, in the order you tap them.';
+  }
 }

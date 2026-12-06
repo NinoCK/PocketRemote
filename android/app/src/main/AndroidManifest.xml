@@ -25,6 +25,12 @@
             <category android:name="android.intent.category.OPENABLE" />
             <data android:mimeType="*/*" />
         </intent>
+
+        <!-- Pocket cards: lets the provider find the default home app (docs/contracts/pocket-cards.md) -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.HOME" />
+        </intent>
     </queries>
 
     <!-- Hardware capabilities (optional) -->
@@ -112,6 +118,22 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/ir_button_widget_info" />
         </receiver>
+
+        <!-- Pocket cards for PocketLauncher's panel (docs/contracts/pocket-cards.md). Open to any
+             caller on purpose: every call checks that the caller is the default home app. -->
+        <provider
+            android:name=".pocketcards.PocketCardsProvider"
+            android:authorities="${applicationId}.pocketcards"
+            android:exported="true"
+            tools:ignore="ExportedContentProvider">
+            <intent-filter>
+                <action android:name="io.github.ninock.pocket.action.POCKET_CARDS" />
+            </intent-filter>
+        </provider>
+
+        <receiver
+            android:name=".pocketcards.PocketCardActionReceiver"
+            android:exported="false" />
 
         <receiver
             android:name=".IrButtonWidgetPinnedReceiver"

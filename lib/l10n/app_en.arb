@@ -2451,5 +2451,18 @@
   "clearTooltip": "Clear",
   "@clearTooltip": {
     "description": "Tooltip for clear action."
+  },
+  "pocketCardsSettingTitle": "Show cards in PocketLauncher",
+  "pocketCardsSettingSubtitle": "Remotes you mark appear as cards in PocketLauncher’s panel, with a few of their buttons.",
+  "pocketCardRemoteTitle": "Show in PocketLauncher",
+  "pocketCardRemoteSubtitle": "A card in PocketLauncher’s panel with a few of this remote’s buttons",
+  "pocketCardButtonsTitle": "Buttons on the card",
+  "pocketCardButtonsHint": "Choose up to {count} buttons, in the order you tap them.",
+  "@pocketCardButtonsHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }
