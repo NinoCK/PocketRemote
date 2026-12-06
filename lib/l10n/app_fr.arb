@@ -2299,5 +2299,18 @@
   "necTimingsNumeric": "Tous les timings NEC doivent être numériques.",
   "frequencyRangeError": "La fréquence doit être comprise entre 15k et 60k Hz.",
   "pasteTooltip": "Coller",
-  "clearTooltip": "Effacer"
+  "clearTooltip": "Effacer",
+  "pocketCardsSettingTitle": "Afficher les cartes dans PocketLauncher",
+  "pocketCardsSettingSubtitle": "Les télécommandes que vous cochez apparaissent comme cartes dans le panneau de PocketLauncher, avec quelques-uns de leurs boutons.",
+  "pocketCardRemoteTitle": "Afficher dans PocketLauncher",
+  "pocketCardRemoteSubtitle": "Une carte dans le panneau de PocketLauncher avec quelques boutons de cette télécommande",
+  "pocketCardButtonsTitle": "Boutons de la carte",
+  "pocketCardButtonsHint": "Choisissez jusqu’à {count} boutons, dans l’ordre où vous les touchez.",
+  "@pocketCardButtonsHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

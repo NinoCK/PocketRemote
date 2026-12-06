@@ -8797,6 +8797,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Clear'**
   String get clearTooltip;
+
+  /// No description provided for @pocketCardsSettingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Show cards in PocketLauncher'**
+  String get pocketCardsSettingTitle;
+
+  /// No description provided for @pocketCardsSettingSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Remotes you mark appear as cards in PocketLauncher’s panel, with a few of their buttons.'**
+  String get pocketCardsSettingSubtitle;
+
+  /// No description provided for @pocketCardRemoteTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Show in PocketLauncher'**
+  String get pocketCardRemoteTitle;
+
+  /// No description provided for @pocketCardRemoteSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A card in PocketLauncher’s panel with a few of this remote’s buttons'**
+  String get pocketCardRemoteSubtitle;
+
+  /// No description provided for @pocketCardButtonsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Buttons on the card'**
+  String get pocketCardButtonsTitle;
+
+  /// No description provided for @pocketCardButtonsHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose up to {count} buttons, in the order you tap them.'**
+  String pocketCardButtonsHint(int count);
 }
 
 class _AppLocalizationsDelegate

@@ -42,6 +42,8 @@ import org.nslabs.ir_blaster.audio.AudioIrLearner
 import org.nslabs.ir_blaster.huawei.HuaweiIrLearner
 import org.nslabs.ir_blaster.lg.LgIrLearner
 import org.nslabs.ir_blaster.BaseQuickTileService
+import org.nslabs.ir_blaster.pocketcards.PocketCardsChannel
+import org.nslabs.ir_blaster.pocketcards.PocketCardsStore
 import java.util.UUID
 
 class MainActivity : FlutterActivity() {
@@ -106,6 +108,8 @@ class MainActivity : FlutterActivity() {
 
     private fun saveTxTypeToPrefs(t: TxType) {
         prefs.edit().putString("tx_type", t.name).apply()
+        // Pocket cards send natively only on the internal emitter, so the cards change with it.
+        PocketCardsStore.notifyChanged(applicationContext)
     }
 
     private fun loadPreferredUiTxTypeFromPrefs(): String {
@@ -542,6 +546,8 @@ class MainActivity : FlutterActivity() {
             pendingHomeWidgetConfigureId = null
             dispatchHomeWidgetConfigure(id)
         }
+
+        PocketCardsChannel.register(flutterEngine, applicationContext)
 
         shortcutsChannel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, SHORTCUTS_CHANNEL)
         shortcutsChannel?.setMethodCallHandler { call, result ->

@@ -563,6 +563,8 @@ class _LearningModeScreenState extends State<LearningModeScreen>
             id: r.id,
             name: r.name,
             useNewStyle: r.useNewStyle,
+            showInPocketLauncher: r.showInPocketLauncher,
+            pocketCardButtonIds: r.pocketCardButtonIds,
             buttons: [...r.buttons, _buildSavedButton(signal, buttonName)],
           );
           targetRemote = next;

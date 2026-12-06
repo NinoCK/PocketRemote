@@ -4883,4 +4883,27 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get clearTooltip => 'Effacer';
+
+  @override
+  String get pocketCardsSettingTitle =>
+      'Afficher les cartes dans PocketLauncher';
+
+  @override
+  String get pocketCardsSettingSubtitle =>
+      'Les télécommandes que vous cochez apparaissent comme cartes dans le panneau de PocketLauncher, avec quelques-uns de leurs boutons.';
+
+  @override
+  String get pocketCardRemoteTitle => 'Afficher dans PocketLauncher';
+
+  @override
+  String get pocketCardRemoteSubtitle =>
+      'Une carte dans le panneau de PocketLauncher avec quelques boutons de cette télécommande';
+
+  @override
+  String get pocketCardButtonsTitle => 'Boutons de la carte';
+
+  @override
+  String pocketCardButtonsHint(int count) {
+    return 'Choisissez jusqu’à $count boutons, dans l’ordre où vous les touchez.';
+  }
 }

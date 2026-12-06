@@ -8,6 +8,8 @@ class RemoteEditorDraft {
     required this.name,
     required this.layoutStyle,
     required List<IRButton> buttons,
+    this.showInPocketLauncher = false,
+    this.pocketCardButtonIds = const <String>[],
   })  : buttons = List<IRButton>.from(buttons),
         _initialName = name,
         _initialLayoutStyle = layoutStyle,
@@ -32,10 +34,16 @@ class RemoteEditorDraft {
           ? RemoteLayoutStyle.wide
           : RemoteLayoutStyle.compact,
       buttons: remote.buttons,
+      showInPocketLauncher: remote.showInPocketLauncher,
+      pocketCardButtonIds: remote.pocketCardButtonIds,
     );
   }
 
   final int? remoteId;
+
+  /// The remote's Pocket card settings travel through the editor untouched.
+  final bool showInPocketLauncher;
+  final List<String> pocketCardButtonIds;
   final String _initialName;
   final RemoteLayoutStyle _initialLayoutStyle;
   final List<IRButton> _initialButtons;
@@ -59,6 +67,8 @@ class RemoteEditorDraft {
       name: name,
       layoutStyle: layoutStyle,
       buttons: buttons,
+      showInPocketLauncher: showInPocketLauncher,
+      pocketCardButtonIds: pocketCardButtonIds,
     );
   }
 
@@ -68,6 +78,8 @@ class RemoteEditorDraft {
       name: name,
       buttons: List<IRButton>.from(buttons),
       useNewStyle: useNewStyle,
+      showInPocketLauncher: showInPocketLauncher,
+      pocketCardButtonIds: pocketCardButtonIds,
     );
   }
 

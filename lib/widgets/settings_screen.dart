@@ -11,6 +11,7 @@ import 'package:irblaster_controller/state/home_surface_prefs.dart';
 import 'package:irblaster_controller/state/app_theme.dart';
 import 'package:irblaster_controller/state/dynamic_color.dart';
 import 'package:irblaster_controller/state/macros_state.dart';
+import 'package:irblaster_controller/state/pocket_cards.dart';
 import 'package:irblaster_controller/state/remote_display_prefs.dart';
 import 'package:irblaster_controller/state/remotes_state.dart';
 import 'package:irblaster_controller/utils/ir_transmitter_platform.dart';
@@ -1438,6 +1439,7 @@ class SettingsScreen extends StatelessWidget {
                 );
               },
             ),
+            const _PocketCardsSwitch(),
           ],
         ),
       ),
@@ -1501,6 +1503,40 @@ class SettingsScreen extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// The "Show cards in PocketLauncher" switch (docs/contracts/pocket-cards.md).
+class _PocketCardsSwitch extends StatefulWidget {
+  const _PocketCardsSwitch();
+
+  @override
+  State<_PocketCardsSwitch> createState() => _PocketCardsSwitchState();
+}
+
+class _PocketCardsSwitchState extends State<_PocketCardsSwitch> {
+  bool _value = true;
+
+  @override
+  void initState() {
+    super.initState();
+    PocketCards.instance.isEnabled().then((v) {
+      if (mounted) setState(() => _value = v);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return SwitchListTile.adaptive(
+      secondary: const Icon(Icons.dashboard_customize_outlined),
+      title: Text(context.l10n.pocketCardsSettingTitle),
+      subtitle: Text(context.l10n.pocketCardsSettingSubtitle),
+      value: _value,
+      onChanged: (next) async {
+        setState(() => _value = next);
+        await PocketCards.instance.setEnabled(next);
+      },
     );
   }
 }

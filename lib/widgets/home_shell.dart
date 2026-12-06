@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:irblaster_controller/l10n/l10n.dart';
 import 'package:irblaster_controller/state/app_locale.dart';
 import 'package:irblaster_controller/state/app_shortcuts.dart';
+import 'package:irblaster_controller/state/pocket_cards.dart';
 import 'package:irblaster_controller/state/continue_context_prefs.dart';
 import 'package:irblaster_controller/state/haptics.dart';
 import 'package:irblaster_controller/utils/ir_transmitter_platform.dart';
@@ -57,6 +58,7 @@ class _HomeShellState extends State<HomeShell> {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       unawaited(AppShortcutController.instance.sync(context.l10n));
+      unawaited(PocketCards.instance.sync(l10n: context.l10n));
     });
   }
 
@@ -75,6 +77,7 @@ class _HomeShellState extends State<HomeShell> {
   void _handleShortcutInputsChanged() {
     if (!mounted) return;
     unawaited(AppShortcutController.instance.sync(context.l10n));
+    unawaited(PocketCards.instance.sync(l10n: context.l10n));
   }
 
   void _closeStartupSheetIfOpen() {

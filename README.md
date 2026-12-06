@@ -145,6 +145,31 @@ The Signal Tester is designed to help discover unknown working IR commands.
 - Restore Demo Remote: Reset to a built‑in demo configuration.
 - Delete all remotes: Clear the entire list from this device.
 
+### Pocket cards in PocketLauncher
+
+PocketRemote can show a remote as a card in PocketLauncher's left panel, with up to four of its
+buttons. Open a remote, tap the menu (three dots), then "Show in PocketLauncher": switch it on and tick
+the buttons for the card (by default power and volume when the remote has them, else its first four).
+Settings > Device Controls has a master switch, "Show cards in PocketLauncher" (on by default; nothing
+is offered until you mark a remote).
+
+- A tap on the card's title opens PocketRemote on that remote.
+- A tap on a button sends it **without opening the app** when the selected transmitter is the phone's
+  built-in IR emitter. With a USB dongle or audio adapter selected, on a phone without an emitter, or
+  for a signal that cannot be previewed, the button opens PocketRemote on the remote and sends it
+  there.
+- The card choice is stored in the remote's own JSON (`pocketCard: {buttons: [ids]}`, written only for
+  marked remotes), so backups of unmarked remotes are byte-for-byte what IR Blaster writes and IR
+  Blaster ignores the key. Importing a backup does not mark remotes (button ids change on import).
+- The contract with PocketLauncher is in [docs/contracts/pocket-cards.md](docs/contracts/pocket-cards.md).
+  Implementation: `lib/state/pocket_cards.dart` (what to offer; sends the payload on every
+  `writeRemotelist`), `android/app/src/main/kotlin/org/nslabs/ir_blaster/pocketcards/` (the provider,
+  its store, the non-exported send receiver). Encoders were **not** ported to Kotlin: Dart works out the
+  carrier frequency and mark/space pattern of each chosen button (the same `previewIRButton` the home
+  widget and quick tiles use) and hands them to the native store, which is what the receiver replays
+  through `ConsumerIrManager`. The cost: a card is only as fresh as the last time the app saved the
+  remotes (every edit does).
+
 ## Learning Mode
 
 - Open Settings > Learning Mode to capture a button from a physical remote with a supported USB learning dongle.

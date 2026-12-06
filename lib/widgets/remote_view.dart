@@ -21,6 +21,7 @@ import 'package:irblaster_controller/utils/ir_transmitter_platform.dart';
 import 'package:irblaster_controller/utils/remote.dart';
 import 'package:irblaster_controller/widgets/create_button.dart';
 import 'package:irblaster_controller/widgets/ir_waveform_view.dart';
+import 'package:irblaster_controller/widgets/pocket_card_sheet.dart';
 import 'package:irblaster_controller/widgets/quick_tile_chooser.dart';
 import 'package:irblaster_controller/widgets/remote_editor/remote_editor_draft.dart';
 import 'package:irblaster_controller/widgets/remote_studio_screen.dart';
@@ -1022,6 +1023,29 @@ class RemoteViewState extends State<RemoteView> {
                             ),
                           ),
                         );
+                      },
+                    ),
+                    const Divider(height: 0),
+                    ListTile(
+                      contentPadding: EdgeInsets.zero,
+                      leading: Icon(
+                        _remote.showInPocketLauncher
+                            ? Icons.dashboard_customize_rounded
+                            : Icons.dashboard_customize_outlined,
+                      ),
+                      title: Text(context.l10n.pocketCardRemoteTitle),
+                      subtitle: Text(context.l10n.pocketCardRemoteSubtitle),
+                      trailing: const Icon(Icons.chevron_right_rounded),
+                      onTap: () {
+                        Navigator.of(ctx).pop();
+                        Future.microtask(() {
+                          if (!mounted) return;
+                          showPocketCardSheet(
+                            context,
+                            remote: _remote,
+                            onChanged: _persistRemote,
+                          );
+                        });
                       },
                     ),
                     const Divider(height: 0),
